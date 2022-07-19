@@ -9,46 +9,68 @@ Name | Description | Unit
 -- | -- | --
 frameNum | Frame number   of the vehicle waypoint captured at 30 frames per second | -
 carId | Vehicle   unique identifier that remains consistent for all vehicle waypoints across   the entire video | -
-carCenterX | Pixel   x-coordinate of vehicle bounding box center point | Pixel
-carCenterY | Pixel   y-coordinate of vehicle bounding box center point | Pixel
-boundingBox1X | Pixel x-coordinate   of vehicle bounding box vertex 1 | Pixel
-boundingBox1Y | Pixel   y-coordinate of vehicle bounding box vertex 1 | Pixel
-boundingBox2X | Pixel   x-coordinate of vehicle bounding box vertex 2 | Pixel
-boundingBox2Y | Pixel   y-coordinate of vehicle bounding box vertex 2 | Pixel
-boundingBox3X | Pixel   x-coordinate of vehicle bounding box vertex 3 | Pixel
-boundingBox3Y | Pixel   y-coordinate of vehicle bounding box vertex 3 | Pixel
-boundingBox4X | Pixel   x-coordinate of vehicle bounding box vertex 4 | Pixel
-boundingBox4Y | Pixel   y-coordinate of vehicle bounding box vertex 4 | Pixel
-carCenterXft | X-coordinate   of vehicle bounding box center point in feet | Feet
-carCenterYft | Y-coordinate   of vehicle bounding box center point in feet | Feet
-boundingBox1Xft | X -coordinate   of vehicle bounding box vertex 1 in feet | Feet
-boundingBox1Yft | Y -coordinate   of vehicle bounding box vertex 1 in feet | Feet
-boundingBox2Xft | X -coordinate   of vehicle bounding box vertex 2 in feet | Feet
-boundingBox2Yft | Y -coordinate   of vehicle bounding box vertex 2 in feet | Feet
-boundingBox3Xft | X -coordinate   of vehicle bounding box vertex 3 in feet | Feet
-boundingBox3Yft | Y -coordinate   of vehicle bounding box vertex 3 in feet | Feet
-boundingBox4Xft | X-coordinate   of vehicle bounding box vertex 4 in feet | Feet
-boundingBox4Yft | Y -coordinate   of vehicle bounding box vertex 4 in feet | Feet
-carCenterLat* | Global latitude   of vehicle bounding box center point | Degrees
-carCenterLon* | Global   longitude of vehicle bounding box center point | Degrees
-boundingBox1Lat* | Global   latitude of vehicle bounding box vertex 1 | Degrees
-boundingBox1Lon* | Global   longitude of vehicle bounding box vertex 1 | Degrees
-boundingBox2Lat* | Global   latitude of vehicle bounding box vertex 1 | Degrees
-boundingBox2Lon* | Global   longitude of vehicle bounding box vertex 1 | Degrees
-boundingBox3Lat* | Global   latitude of vehicle bounding box vertex 1 | Degrees
-boundingBox3Lon* | Global   longitude of vehicle bounding box vertex 1 | Degrees
-boundingBox4Lat* | Global   latitude of vehicle bounding box vertex 1 | Degrees
-boundingBox4Lon* | Global   longitude of vehicle bounding box vertex 1 | Degrees
-speed | Vehicle   waypoint speed | Miles per   Hour
-heading | Vehicle   waypoint heading | Degrees
-laneId | Waypoint lane   number according to the supplementary lane map | -
+carCenterX | Pixel x-coordinate of vehicle bounding box center point | Pixel
+carCenterY | Pixel y-coordinate of vehicle bounding box center point | Pixel
+headX | Pixel x-coordinate of vehicle bounding box front center point | Pixel
+headY | Pixel y-coordinate of vehicle bounding box front center point | Pixel
+tailX | Pixel x-coordinate of vehicle bounding box rear center point | Pixel
+tailY | Pixel y-coordinate of vehicle bounding box rear center point | Pixel
+boundingBox1X | Pixel x-coordinate of vehicle bounding box vertex 1 | Pixel
+boundingBox1Y | Pixel y-coordinate of vehicle bounding box vertex 1 | Pixel
+boundingBox2X | Pixel x-coordinate of vehicle bounding box vertex 2 | Pixel
+boundingBox2Y | Pixel y-coordinate of vehicle bounding box vertex 2 | Pixel
+boundingBox3X | Pixel x-coordinate of vehicle bounding box vertex 3 | Pixel
+boundingBox3Y | Pixel y-coordinate of vehicle bounding box vertex 3 | Pixel
+boundingBox4X | Pixel x-coordinate of vehicle bounding box vertex 4 | Pixel
+boundingBox4Y | Pixel y-coordinate of vehicle bounding box vertex 4 | Pixel
+carCenterXft | X-coordinate of vehicle bounding box center point in feet | Feet
+carCenterYft | Y-coordinate of vehicle bounding box center point in feet | Feet
+headXft | X-coordinate of vehicle bounding box front center point in feet | Feet
+headYft | Y-coordinate of vehicle bounding box front center point in feet | Feet
+tailXft | X-coordinate of vehicle bounding box rear center point in feet | Feet
+tailYft | Y-coordinate of vehicle bounding box rear center point in feet | Feet
+boundingBox1Xft | X -coordinate of vehicle bounding box vertex 1 in feet | Feet
+boundingBox1Yft | Y -coordinate of vehicle bounding box vertex 1 in feet | Feet
+boundingBox2Xft | X -coordinate of vehicle bounding box vertex 2 in feet | Feet
+boundingBox2Yft | Y -coordinate of vehicle bounding box vertex 2 in feet | Feet
+boundingBox3Xft | X -coordinate of vehicle bounding box vertex 3 in feet | Feet
+boundingBox3Yft | Y -coordinate of vehicle bounding box vertex 3 in feet | Feet
+boundingBox4Xft | X-coordinate of vehicle bounding box vertex 4 in feet | Feet
+boundingBox4Yft | Y -coordinate of vehicle bounding box vertex 4 in feet | Feet
+carCenterLat* | Global latitude of vehicle bounding box center point | Degrees
+carCenterLon* | Global longitude of vehicle bounding box center point | Degrees
+headLat* | Global latitude of vehicle bounding box front center point | Degrees
+headLon* | Global longitude of vehicle bounding box front center point | Degrees
+tailLat* | Global latitude of vehicle bounding box rear center point | Degrees
+tailLon* | Global longitude of vehicle bounding box rear  center point | Degrees
+boundingBox1Lat* | Global latitude of vehicle bounding box vertex 1 | Degrees
+boundingBox1Lon* | Global longitude of vehicle bounding box vertex 1 | Degrees
+boundingBox2Lat* | Global latitude of vehicle bounding box vertex 1 | Degrees
+boundingBox2Lon* | Global longitude of vehicle bounding box vertex 1 | Degrees
+boundingBox3Lat* | Global latitude of vehicle bounding box vertex 1 | Degrees
+boundingBox3Lon* | Global longitude of vehicle bounding box vertex 1 | Degrees
+boundingBox4Lat* | Global latitude of vehicle bounding box vertex 1 | Degrees
+boundingBox4Lon* | Global longitude of vehicle bounding box vertex 1 | Degrees
+speed | Vehicle waypoint speed | Miles per Hour
+heading | Vehicle waypoint heading relative to the global North | Degrees
+course | Vehicle waypoint heading relative to the image coordinate X-axis| Degrees
+laneId | Waypoint lane number according to the supplementary lane map | -
 
 *\*Only provided for US-based locations*
 
 ### X/Y-Coordinate System
-The pixel coordinate system is displayed in the following image.
+The pixel coordinate system is displayed in the image below.
 
-![image](https://user-images.githubusercontent.com/3506082/177387608-aa9fbeaf-72de-4711-a0b6-7eed1af54d58.png)
+<img src="https://user-images.githubusercontent.com/3506082/177387608-aa9fbeaf-72de-4711-a0b6-7eed1af54d58.png" width="500">
+
+### Vehicle Point Features
+The vehicle center, head, tail, and bounding box vertices locations are described in figure below.
+* Bounding box point 1 describes the front right vehicle corner
+* Bounding box point 2 describes the rear right vehicle corner
+* Bounding box point 3 describes the rear left vehicle corner
+* Bounding box point 4 describes the front left vehicle corner
+
+<img src="https://user-images.githubusercontent.com/3506082/179648490-8f7d37c6-b1a8-486d-8690-d03cc9e1df6d.png" width="500">
 
 ### Lane IDs
 A lane map file (lanes.png) is provided for each location to describe the lane numbers.
