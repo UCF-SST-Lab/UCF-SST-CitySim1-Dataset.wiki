@@ -116,7 +116,6 @@ frameSizeX | Pixel x-coordinate   frame size | Pixel
 frameSizeY | Pixel y-coordinate   frame size | Pixel
 recordingFrameRate | Frame rate of   the drone video used to extract the trajectories | Frames Per   Second
 totalFrames | Total number   of frames in the file | -
-recordingDate | Recording   date of the file (mm/dd/yyyy) | -
 recordingTime | Recording time   of the file (hh:mm) | -
 duration | Duration of   the file | Seconds
 
